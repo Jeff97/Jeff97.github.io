@@ -49,11 +49,11 @@ I am **Zhanfeng Li (李展锋)**, an **Assistant Researcher (Postdoctoral Fellow
 <h2 class="home-section-title" id="latest-publication"><span>Latest publication</span></h2>
 
 <article class="publication-update">
-  <p class="section-kicker">New collaboration · Journal of the Mechanics and Physics of Solids</p>
-  <h3><a href="https://doi.org/10.1016/j.jmps.2026.106905">Nonlinear thermoelastic contact between a rigid indenter and a wavy surface</a></h3>
-  <p>Lizichen Chen, Yangkun Du, Yafei Wang, <strong>Zhanfeng Li</strong>, Zihao Du, Zhuangzhuang He, Rongqiao Xu, Michel Destrade, Gangfeng Wang, C.W. Lim &amp; Weiqiu Chen</p>
-  <p class="publication-update__meta">Volume 219 (February 2027), article 106905 · Published online in November 2026</p>
-  <a class="academic-button academic-button--quiet" href="{{ '/publications/#thermoelastic-contact' | relative_url }}">View publication <span aria-hidden="true">↗</span></a>
+  <p class="section-kicker">New collaboration · International Journal of Solids and Structures</p>
+  <h3><a href="https://doi.org/10.1016/j.ijsolstr.2026.114471">Vibrations and shape-programming of hyperelastic beams driven by dynamic growth</a></h3>
+  <p>Jiale Wei, Jiong Wang &amp; <strong>Zhanfeng Li</strong></p>
+  <p class="publication-update__meta">Volume 345 (March 2027), article 114471 · Published online in November 2026</p>
+  <a class="academic-button academic-button--quiet" href="{{ '/publications/#dynamic-growth-beams' | relative_url }}">View publication <span aria-hidden="true">↗</span></a>
 </article>
 
 <h2 class="home-section-title" id="featured-publication"><span>Featured publication</span></h2>

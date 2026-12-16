@@ -3,6 +3,14 @@ title: "Albums"
 permalink: /photos/
 author_profile: true
 gallery_2026:
+  - url: /photos/20261214-Changsha-Talk.jpg
+    image_path: /photos/20261214-Changsha-Talk-thumb.jpg
+    alt: "Zhanfeng Li explaining how magnetization drives bending in a hard-magnetoelastic beam"
+    title: "Presenting my work on hard-magnetoelastic beams in Changsha (2026-12-14)"
+  - url: /photos/20261214-Changsha-Certificate.jpg
+    image_path: /photos/20261214-Changsha-Certificate-thumb.jpg
+    alt: "Zhanfeng Li holding a Certificate of Appreciation with a session chair at the Changsha symposium"
+    title: "With the session chair after my talk in Changsha (2026-12-14)"
   - url: /photos/20260906-ResearchGroup.jpg
     image_path: /photos/20260906-ResearchGroup.jpg
     alt: "Jiong's Group"
@@ -126,7 +134,7 @@ gallery_2019:
 <p>Here are some photos of my activities.</p>
 
 
-<h2 class="photos-section-title"><span>2026</span></h2>
+<h2 class="photos-section-title" id="photos-2026"><span>2026</span></h2>
 {% include gallery id="gallery_2026" %}
 
 <h2 class="photos-section-title"><span>2025</span></h2>
