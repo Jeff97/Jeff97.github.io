@@ -11,6 +11,10 @@ gallery_2026:
     image_path: /photos/20261214-Changsha-Certificate-thumb.jpg
     alt: "Zhanfeng Li holding a Certificate of Appreciation with a session chair at the Changsha symposium"
     title: "With the session chair after my talk in Changsha (2026-12-14)"
+  - url: /photos/20261214-GraduationDinner.jpg
+    image_path: /photos/20261214-GraduationDinner-thumb.jpg
+    alt: "Nine members of our research group gathered around a table at the graduation dinner"
+    title: "We celebrated the graduation of Zuodong Wang (王作栋) and Jianbin Wu (伍建斌) with a dinner to thank our mentors (2026-12-14)"
   - url: /photos/20260906-ResearchGroup.jpg
     image_path: /photos/20260906-ResearchGroup.jpg
     alt: "Jiong's Group"
